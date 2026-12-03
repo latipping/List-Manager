@@ -1,4 +1,4 @@
-# Pack & Go — Version 1.0
+# Pack & Go — Version 1.1
 
 A local-first, dependency-free packing PWA. The public app starts empty. **Do not upload your personal seed or backup JSON to the public repository.**
 
@@ -29,6 +29,12 @@ From the extracted folder run `python -m http.server 8000`, then open `http://lo
 ## Data structure
 
 `items`, `activities`, `bags`, `rules`, `trips` are separate collections. Rule targets are item or bag IDs; `all` and `none` list required and excluded activity IDs; `review` marks unconfirmed links. Bag members can carry their own conditions. Activity `implies` provides reusable presets. Each packing instance stores a snapshot of entries, sources, quantities and packing status. Seed JSON and full backups share schema version 1. All code uses relative paths and works under a GitHub Pages project subdirectory.
+
+## Version 1.1
+
+- Quick pack: start or resume a single activity, context or preset directly from Packing or Activities. Use + New for a fresh or combined instance. Partial definitions still exclude provisional rules unless explicitly enabled in Edit.
+- Categories: manage shared categories under Items or Settings. Add, rename and delete with reassignment. Category renames/reassignments also update saved list headings without altering packing ticks.
+- Quantities: set a default on an item, override in an item inclusion rule or container membership, or tap × quantity on a packing row for a one-off change. The highest applicable quantity wins when several activities share an item; quantities are not added together automatically. Regeneration preserves explicit quantity overrides, and clears the tick if the required quantity changes. Existing backups and data remain compatible with schema version 1.
 
 ## Scope
 
