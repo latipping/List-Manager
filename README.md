@@ -1,4 +1,4 @@
-# Pack & Go — Version 1.1.1
+# Pack & Go — Version 1.1.2
 
 A local-first, dependency-free packing PWA. The public app starts empty. **Do not upload your personal seed or backup JSON to the public repository.**
 
@@ -40,6 +40,10 @@ From the extracted folder run `python -m http.server 8000`, then open `http://lo
 
 - Tapping Packing while already on that tab returns to the packing home screen without deleting the open checklist or losing ticks. Switching to Packing from another tab resumes the previously open checklist.
 - Removed the About your lists panel from Settings. Seed notes remain in the data and backups.
+
+## Version 1.1.2
+
+- Current packing lists: tap Select, tick individual lists or Select all, then Delete selected and confirm. Cancel exits selection mode. Only the selected current packing instances and their progress are deleted; archived lists, items, activities, categories, containers and rules are preserved.
 
 ## Scope
 
