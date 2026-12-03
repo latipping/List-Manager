@@ -1,4 +1,4 @@
-# Pack & Go — Version 1.1
+# Pack & Go — Version 1.1.1
 
 A local-first, dependency-free packing PWA. The public app starts empty. **Do not upload your personal seed or backup JSON to the public repository.**
 
@@ -20,7 +20,7 @@ The public code is generic; personal data is imported on the phone and stays in 
 - **Items:** create, search, rename and categorise each physical item. Assign the same item to multiple activities. Conditional and provisional links are edited under View rules.
 - **Activities:** create activities, contexts or presets, select direct items, and define activities included by a preset. Edit rules to combine required activities (AND) and exclusions (NOT). Multiple rules for the same item act as OR. Mark a provisional rule confirmed by clearing its review checkbox. Review incomplete definitions and clear the Partial flag when satisfied.
 - **Containers:** edit unconditional contents, conditional contents and inclusion rules. An item appears once, even if it belongs to multiple selected contexts/containers. If more than one selected container includes it, the first matching container displays it; all inclusion reasons are retained.
-- **Settings:** import/export JSON and inspect the seed notes. Storage uses IndexedDB with localStorage fallback. Backups include personal data and packing history. Clearing website data, changing the site URL, browser eviction or using a different device can lose or separate saved data.
+- **Settings:** import/export JSON and manage categories. Storage uses IndexedDB with localStorage fallback. Backups include personal data and packing history. Clearing website data, changing the site URL, browser eviction or using a different device can lose or separate saved data.
 
 ## Local development
 
@@ -35,6 +35,11 @@ From the extracted folder run `python -m http.server 8000`, then open `http://lo
 - Quick pack: start or resume a single activity, context or preset directly from Packing or Activities. Use + New for a fresh or combined instance. Partial definitions still exclude provisional rules unless explicitly enabled in Edit.
 - Categories: manage shared categories under Items or Settings. Add, rename and delete with reassignment. Category renames/reassignments also update saved list headings without altering packing ticks.
 - Quantities: set a default on an item, override in an item inclusion rule or container membership, or tap × quantity on a packing row for a one-off change. The highest applicable quantity wins when several activities share an item; quantities are not added together automatically. Regeneration preserves explicit quantity overrides, and clears the tick if the required quantity changes. Existing backups and data remain compatible with schema version 1.
+
+## Version 1.1.1
+
+- Tapping Packing while already on that tab returns to the packing home screen without deleting the open checklist or losing ticks. Switching to Packing from another tab resumes the previously open checklist.
+- Removed the About your lists panel from Settings. Seed notes remain in the data and backups.
 
 ## Scope
 
