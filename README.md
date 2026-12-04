@@ -1,4 +1,4 @@
-# Pack & Go — Version 1.1.2
+# Pack & Go — Version 1.1.3
 
 A local-first, dependency-free packing PWA. The public app starts empty. **Do not upload your personal seed or backup JSON to the public repository.**
 
@@ -44,6 +44,10 @@ From the extracted folder run `python -m http.server 8000`, then open `http://lo
 ## Version 1.1.2
 
 - Current packing lists: tap Select, tick individual lists or Select all, then Delete selected and confirm. Cancel exits selection mode. Only the selected current packing instances and their progress are deleted; archived lists, items, activities, categories, containers and rules are preserved.
+
+## Version 1.1.3
+
+- Containers have a dedicated contents editor, accessible through Items, Activities and the View containers link on relevant categories. Existing contents are shown directly with effective quantities, conditional requirements and exclusions. Add existing or new catalogue items, remove memberships, and edit quantities and conditions in one form. Save container commits the changes together; cancelling discards unsaved edits. Removing a membership does not delete the catalogue item. Existing packing instances remain snapshots until explicitly regenerated.
 
 ## Scope
 
