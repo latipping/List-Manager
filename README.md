@@ -1,4 +1,4 @@
-# Pack & Go — Version 1.1.4
+# Pack & Go — Version 1.1.5
 
 A local-first, dependency-free packing PWA. The public app starts empty. **Do not upload your personal seed or backup JSON to the public repository.**
 
@@ -52,6 +52,10 @@ From the extracted folder run `python -m http.server 8000`, then open `http://lo
 ## Version 1.1.4
 
 - Manage categories: tap a category name or View contents to see every item and container assigned to it. Edit an individual item, create an item or container in that category, or move multiple existing items and containers into it. A category is a classification, not a container: moving an item changes its category only, retaining its activity rules, bag membership, quantities and packing ticks. Saved packing entries are recategorised by item or container ID. Editors opened from a category return to its contents after saving.
+
+## Version 1.1.5
+
+- Create new items directly inside the new or existing activity editor. Choose a category and default quantity, then add each item to the activity. New items are selected automatically, and are saved to the catalogue and linked to the activity when Save activity is pressed. Cancelling leaves the catalogue unchanged. Existing items and activity relationships remain available.
 
 ## Scope
 
